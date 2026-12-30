@@ -1,0 +1,16 @@
+check,name,passed,detail
+C01,Raw file checksum matches the manifest,True,9cffdb4ab8c6135b
+C02,Row count matches the manifest,True,"10,324 rows"
+C03,All source columns present,True,33 columns
+C04,No duplicate line ids,True,line_id is unique
+C05,Every raw row is loaded or quarantined,True,"10,324 loaded + 0 quarantined = 10,324"
+C06,"Every date, weight and freight value parsed or mapped to a status",True,0 unmapped values
+C07,Every freight and weight reference points at a line on the same shipment,True,"2,445 references checked"
+C08,At most one freight amount per shipment,True,"7,030 shipments"
+C09,Pack price x quantity matches line value within 1%,True,largest gap 1.0000%
+C10,Total line value in the warehouse equals the raw file,True,"$1,627,584,457.29"
+C11,Supplier scorecard adds up to all vendor PO lines and spend,True,"4,920 lines, $542,212,022"
+C12,Shipment freight equals the line freight it came from (no double count),True,"$68,817,849.41"
+C13,Stock moves from distribution centres carry no vendor PO date,True,"5,404 lines"
+C14,"Every follow-up row has a rule, priority and owner",True,"2,999 rows"
+C15,Warehouse tables hold every row,True,"po_lines 10,324, shipments 7,030, issues 2,999"

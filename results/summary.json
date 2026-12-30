@@ -1,0 +1,111 @@
+{
+  "overview": {
+    "raw_rows": 10324,
+    "lines": 10324,
+    "quarantined": 0,
+    "direct_lines": 4920,
+    "rdc_lines": 5404,
+    "direct_pos": 2816,
+    "direct_vendors": 72,
+    "direct_spend": 542212022.3399999,
+    "all_spend": 1627584457.29,
+    "countries": 40,
+    "items": 174,
+    "first_year": 2006,
+    "last_year": 2015
+  },
+  "references": {
+    "reference_lines": 2445,
+    "references_found": 2445,
+    "references_same_shipment": 2445,
+    "freight_total_correct": 68817849.41,
+    "freight_total_naive": 107936614.43,
+    "naive_overstatement": 0.5684392255116828,
+    "shipments": 7030,
+    "shipments_freight_known": 6198,
+    "direct_shipments": 3590,
+    "direct_shipments_freight_known": 2993
+  },
+  "lifecycle": {
+    "excluded_order_lines": 10,
+    "lines_measured": 4910,
+    "quote_to_po_days_median": 24.0,
+    "planned_lead_days_median": 92.0,
+    "actual_lead_days_median": 92.0,
+    "record_lag_days_median": 0.0,
+    "quote_to_po_days_p90": 137.0,
+    "planned_lead_days_p90": 202.0,
+    "actual_lead_days_p90": 206.0,
+    "record_lag_days_p90": 3.0,
+    "late_lines": 259,
+    "early_lines": 405,
+    "median_days_late": 13.0
+  },
+  "ontime": {
+    "overall": {
+      "lines": 4920,
+      "on_time": 4661,
+      "rate": 0.9473577235772358,
+      "lo": 0.9407613082401743,
+      "hi": 0.9532561041430262
+    },
+    "ocean_vs_air": {
+      "rate_exposed": 0.17759562841530055,
+      "rate_unexposed": 0.05100896860986547,
+      "n_exposed": 366,
+      "n_unexposed": 3568,
+      "risk_ratio": 3.481654957064793,
+      "rr_low": 2.6792237591078916,
+      "rr_high": 4.524415401605021,
+      "odds_ratio": 4.017560512577123,
+      "chi2": 90.39534710265058,
+      "p": 1.9502422328882393e-21,
+      "cramers_v": 0.15158487172439644,
+      "min_expected": 22.979664463650227
+    }
+  },
+  "concentration": {
+    "vendors": 72,
+    "top5_share": 0.7263597497162055,
+    "top10_share": 0.8950777295854085,
+    "vendors_to_80pct": 7,
+    "top_vendor": "Orgenics, Ltd",
+    "top_vendor_share": 0.2724088454781274
+  },
+  "below": {
+    "vendors": [
+      "Orgenics, Ltd",
+      "Aurobindo Pharma Limited",
+      "CIPLA LIMITED"
+    ],
+    "count": 3,
+    "spend_share": 0.5140899589002648,
+    "lines": 1597,
+    "late_lines": 215
+  },
+  "price": {
+    "item_years": 198,
+    "items": 76,
+    "spend_compared": 381105405.83000004,
+    "spend_above_low": 25413035.849250957,
+    "share_above_low": 0.06668243341734956,
+    "top5_items_share_of_gap": 0.7138071593374196,
+    "median_ratio": 1.2162802273418116
+  },
+  "review": {
+    "issue_rows": 2999,
+    "line_issue_rows": 2994,
+    "lines_flagged": 2475,
+    "lines_flagged_high_medium": 982,
+    "high_rows": 34,
+    "vendor_pairs": 5,
+    "rules": 13
+  },
+  "counts": {
+    "po_lines": 10324,
+    "shipments": 7030,
+    "issues": 2999
+  },
+  "checks_passed": 15,
+  "checks_total": 15
+}

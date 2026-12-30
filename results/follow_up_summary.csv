@@ -1,0 +1,14 @@
+rule,issue,priority,owner,records,share_of_lines
+R06,Line value is zero,High,Buyer,17,0.00164664858581945
+R11,Vendor name may duplicate another vendor record,High,Contract specialist (vendor master),5,0.00048430840759395585
+R12,PO sent after the goods were delivered,High,Buyer,5,0.00048430840759395585
+R09,PO sent after the scheduled delivery date,High,Buyer,4,0.0003874467260751647
+R01,Delivery recorded before the delivery date,High,Shipment owner (Managed By),3,0.0002905850445563735
+R05,Shipment mode missing,Medium,Logistics,360,0.03487020534676482
+R03,PO sent date not captured on a vendor PO,Medium,Buyer,328,0.0317706315381635
+R02,Delivery recorded more than 30 days after delivery,Medium,Shipment owner (Managed By),268,0.025958930647036034
+R10,Price quote sent after the PO was sent,Medium,Buyer,5,0.00048430840759395585
+R13,Pack price more than 10 times above or below the item's median price that year,Medium,Buyer,5,0.00048430840759395585
+R08,Weight not in the record (captured separately),Low,Logistics,1507,0.14597055404881829
+R07,Insurance amount missing,Low,Logistics,287,0.027799302595893065
+R04,Price quote sent date not captured,Low,Buyer,205,0.01985664471135219

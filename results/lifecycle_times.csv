@@ -1,0 +1,28 @@
+group_by,group,step,lines,median_days,p90_days
+all,All vendor POs,Price quote to PO,3834,24.0,137.0
+all,All vendor POs,PO to scheduled delivery,4582,92.0,202.0
+all,All vendor POs,PO to actual delivery,4582,92.0,206.0
+all,All vendor POs,Delivery to record update,4910,0.0,3.0
+product_group,ARV,Price quote to PO,2643,24.0,188.0
+product_group,ARV,PO to scheduled delivery,3050,103.0,210.39999999999964
+product_group,ARV,PO to actual delivery,3050,102.0,221.0
+product_group,ARV,Delivery to record update,3316,0.0,2.0
+product_group,HRDT,Price quote to PO,1166,22.0,55.0
+product_group,HRDT,PO to scheduled delivery,1487,83.0,181.0
+product_group,HRDT,PO to actual delivery,1487,84.0,179.4000000000001
+product_group,HRDT,Delivery to record update,1548,0.0,6.0
+shipment_mode,Air,Price quote to PO,2735,21.0,57.0
+shipment_mode,Air,PO to scheduled delivery,3362,99.0,188.0
+shipment_mode,Air,PO to actual delivery,3362,99.0,190.0
+shipment_mode,Air,Delivery to record update,3561,0.0,5.0
+shipment_mode,Ocean,Price quote to PO,366,22.0,64.0
+shipment_mode,Ocean,PO to scheduled delivery,366,164.0,253.5
+shipment_mode,Ocean,PO to actual delivery,366,167.0,260.0
+shipment_mode,Ocean,Delivery to record update,366,0.0,4.0
+shipment_mode,Truck,Price quote to PO,715,97.0,412.0
+shipment_mode,Truck,PO to scheduled delivery,792,4.0,287.0
+shipment_mode,Truck,PO to actual delivery,792,4.0,287.0
+shipment_mode,Truck,Delivery to record update,918,0.0,0.0
+shipment_mode,Missing,PO to scheduled delivery,44,21.0,78.0
+shipment_mode,Missing,PO to actual delivery,44,3.5,78.0
+shipment_mode,Missing,Delivery to record update,47,0.0,0.0
